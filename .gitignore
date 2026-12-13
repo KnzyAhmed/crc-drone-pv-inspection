@@ -1,0 +1,7 @@
+.venv/
+data/raw/
+results/*
+!results/tuning_all_plants.csv
+__pycache__/
+*.npz
+.DS_Store
