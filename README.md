@@ -50,3 +50,7 @@ Training uses a GPU or Apple-silicon (MPS) device if available. Everything after
 ## Citation
 
 If you use the code or the plant labels, please cite the paper (citation details to be added after publication) and the PVF-10 dataset paper.
+
+## Licence
+
+The code is released under the MIT licence (see `LICENSE`). The plant labels in `data/pvf10_plant_labels.csv` are derived from PVF-10 and follow its non-commercial research terms.
