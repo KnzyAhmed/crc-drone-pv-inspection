@@ -11,6 +11,8 @@ The paper tests whether conformal risk control (CRC) can clear healthy-looking s
 | `data/pvf10_plant_labels.csv` | The plant of every PVF-10 image, recovered from the coordinates stored in the original image files, with its source drone photograph and flight date. PVF-10 ships no plant labels; this file is what makes the leave-one-plant-out evaluation possible |
 | `notebooks/` | Every script used for the results in the paper, numbered in the order they run |
 | `results/tuning_all_plants.csv` | Validation accuracy of each classifier under each of the four training settings |
+| `results/tuning_per_split.csv` | Validation accuracy of each setting for every held-out plant and similar-data seed, from `15_reselect_settings.py` |
+| `results/reselect_summary.csv` | The setting chosen for each classifier and split (Table I of the paper) |
 | `requirements.txt` | Package versions used |
 
 The images themselves are not included. Download them from their sources (below) under their own licences.

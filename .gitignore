@@ -5,3 +5,5 @@ results/*
 __pycache__/
 *.npz
 .DS_Store
+!results/tuning_per_split.csv
+!results/reselect_summary.csv
